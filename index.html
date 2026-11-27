@@ -3,228 +3,78 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>rafaela cristina | portfolio</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>rafaela cristina</title>
+    <link rel="stylesheet" href="../styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- Header com navegação -->
-    <header class="header">
-        <div class="container">
-            <div class="logo">
-                <h1 class="pixel-text">RAFAELA CRISTINA</h1>
-            </div>
-            <nav class="nav">
-                <a href="#portfolio" class="nav-link">portfolio</a>
-                <a href="#sobre" class="nav-link">about</a>
-                <a href="/layout-experiments/layout1.html" class="nav-link">layout1</a>
-                <a href="/layout-experiments/layout2.html" class="nav-link">layout2</a>
-                <a href="/layout-experiments/layout3.html" class="nav-link">layout3</a>
-            </nav>
-        </div>
-    </header>
-
-    <!-- Seção Portfólio -->
-    <section id="portfolio" class="portfolio">
-        <div class="container">
-            <div class="portfolio-filters">
-                <button class="filter-btn active" data-filter="all">all</button>
-                <button class="filter-btn" data-filter="physicat">physicat</button>
-                <button class="filter-btn" data-filter="human invasion">human invasion</button>
-                <button class="filter-btn" data-filter="animal crossing fanart">animal crossing fanart</button>
-            </div>
-            <div class="portfolio-grid">
-                <!-- PhysiCat -->
-                <div class="portfolio-item" data-category="physicat">
-                    <div class="portfolio-image">
-                        <img src="assets/images/physicat/physicat_level1.gif" alt="Level 1 Gameplay">
-                        <div class="portfolio-overlay">
-                            <h3>physicat</h3>
-                            <p>level 1 gameplay</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-category="physicat">
-                    <div class="portfolio-image">
-                        <img src="assets/images/physicat/physicat_level2.gif" alt="Level 2 Gameplay">
-                        <div class="portfolio-overlay">
-                            <h3>physicat</h3>
-                            <p>level 2 gameplay</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-category="physicat">
-                    <div class="portfolio-image">
-                        <img src="assets/images/physicat/physicat_level3.gif" alt="Level 3 Gameplay">
-                        <div class="portfolio-overlay">
-                            <h3>physicat</h3>
-                            <p>level 3 gameplay</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-category="physicat">
-                    <div class="portfolio-image">
-                        <img src="assets/images/physicat/moira_sprites.gif" alt="Moira Walking Animation">
-                        <div class="portfolio-overlay">
-                            <h3>physicat</h3>
-                            <p>moira walking animation</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-category="physicat">
-                    <div class="portfolio-image">
-                        <img src="assets/images/physicat/moira_jumping_animation.gif" alt="Moira Jumping Animation">
-                        <div class="portfolio-overlay">
-                            <h3>physicat</h3>
-                            <p>moira jumping animation</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-category="physicat">
-                    <div class="portfolio-image">
-                        <img src="assets/images/physicat/moira_scooter_animation.gif" alt="Moira's Scooter Animation">
-                        <div class="portfolio-overlay">
-                            <h3>physicat</h3>
-                            <p>moira's scooter animation</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item item-large" data-category="physicat">
-                    <div class="portfolio-image">
-                        <img src="assets/images/physicat/background_level1.png" alt="Level 1 Background">
-                        <div class="portfolio-overlay">
-                            <h3>physicat</h3>
-                            <p>level 1 background</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item item-large" data-category="physicat">
-                    <div class="portfolio-image">
-                        <img src="assets/images/physicat/background_level2.png" alt="Level 2 Background">
-                        <div class="portfolio-overlay">
-                            <h3>physicat</h3>
-                            <p>level 2 background</p>
-                        </div>
-                    </div>
-                </div> 
-                <div class="portfolio-item item-large" data-category="physicat">
-                    <div class="portfolio-image">
-                        <img src="assets/images/physicat/background_level3.png" alt="Level 3 Background">
-                        <div class="portfolio-overlay">
-                            <h3>physicat</h3>
-                            <p>level 3 background</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Animal Crossing Project -->
-                <div class="portfolio-item item-large" data-category="animal crossing fanart">
-                    <div class="portfolio-image">
-                        <img src="assets/images/animalForest/animal_forest.gif" alt="Animal Crossing Inspired Tileset">
-                        <div class="portfolio-overlay">
-                            <h3>animal crossing fanart</h3>
-                            <p>tilesets and characters</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item item-large" data-category="animal crossing fanart">
-                    <div class="portfolio-image">
-                        <img src="assets/images/animalForest/floresta_dos_animais.png" alt="Animal Crossing Inspired Characters">
-                        <div class="portfolio-overlay">
-                            <h3>animal crossing fanart</h3>
-                            <p>characters sprite</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Human Invasion -->
-                <div class="portfolio-item" data-category="human invasion">
-                    <div class="portfolio-image">
-                        <img src="assets/images/humanInvasion/human_invasion.gif" alt="Human Invasion Gameplay">
-                        <div class="portfolio-overlay">
-                            <h3>human invasion</h3>
-                            <p>gameplay</p>
-                        </div>
-                    </div>
-                </div>                
-                <div class="portfolio-item" data-category="human invasion">
-                    <div class="portfolio-image">
-                        <img src="assets/images/humanInvasion/background_human_invasion.png" alt="Background">
-                        <div class="portfolio-overlay">
-                            <h3>human invasion</h3>
-                            <p>background</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item" data-category="human invasion">
-                    <div class="portfolio-image">
-                        <img src="assets/images/humanInvasion/hit_and_explosion_animation.gif" alt="Characters Hit and Explosion">
-                        <div class="portfolio-overlay">
-                            <h3>human invasion</h3>
-                            <p>hit and explosion</p>
-                        </div>
-                    </div>
-                </div>
+    <div class="top-border div-20">        
+        <div class="logo">
+            <img src="../images/icon.png">
+            <div class="logo-text">
+                <h1>RAFAELA CRISTINA</h1>
+                <span class="subtitle">welcome to my portfolio</span>
             </div>
         </div>
-    </section>
-
-        <!-- Seção Sobre -->
-        <section id="sobre" class="sobre">
+        <div class="div-20__checker" role="separator" aria-label="Divider"></div>
+    </div>
+    
+    <div class="layout-wrapper">
+        <header class="header">
             <div class="container">
-                <h2 class="section-title pixel-text">ABOUT ME</h2>
-                <div class="sobre-content">
-                    <div class="sobre-text">
-                        <p class="text-large">
-                            hi! i'm rafaela cristina and i'm a 2D artist from brasil. i'm currently working on building this portfolio and i hope to improve it soon!
-                            here you can find two games that i developed for a graduation class: human invasion and physicat. the former is a simple 2D space-shooter, 
-                            and the latter is an educational game about basic physics concepts. the programming for level 2 was done by a classmate :)
-                            <br/>
-                            the last one is one of my personal projects: "animal forest". i intend to recreate the art style of animal crossing games in a retro style!
-                            <br/>
-                            i also enjoy game design and storytelling. i'm currently working on concept art for a fake 2D mobile game and some other fanart.
-                        </p>
+                <nav class="nav">
+                    <ul>
+                        <li>
+                            <a href="index.html" class="nav-link">ABOUT</a>
+                        </li>
+                        <li>
+                            <a href="concept.html" class="nav-link">CONCEPT ART</a>
+                        </li>
+                        <li>
+                            <a href="" class="nav-link">PIXEL ART</a>
+                        </li>
+                        <li>
+                            <a href="" class="nav-link">CHARACTERS</a>
+                        </li>
+                        <li>
+                            <a href="" class="nav-link">PHOTOGRAPHY</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        
+        <section>
+            <div class="portfolio">
+                <div class="welcome">
+                    <div class="welcome-about">
+                        <h3>Bem-vindo ao meu portfolio!</h3>
                         <p>
-                            my main sources of inspiration are '90s and '00s aesthetics, as well as pixel art games like the classic pokémon :)
-                            i mainly use krita for 2D art and aseprite for pixel art.
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus non congue lorem. Nunc a erat sit amet dui placerat tincidunt 
+                            ac sit amet nisl. Nunc hendrerit tortor sit amet vestibulum fringilla. In mattis tellus ante, sed facilisis purus vehicula at. 
+                            Proin fringilla aliquet bibendum. Sed sed felis sapien. Nam tristique efficitur diam, nec condimentum odio ultrices mollis. 
+                            Integer felis ante, gravida in feugiat et, semper non eros. Mauris et imperdiet dolor, quis blandit nisl. Vestibulum rhoncus leo 
+                            nec accumsan bibendum. Mauris eget nibh sit amet felis elementum aliquam et non orci. 
                         </p>
-                        <p class="social-intro">
-                            you can learn more about me and my work below:
-                        </p>
-                        <div class="social-links">
-                            <a href="mailto:rafamends89@gmail.com" class="social-link">
-                                <span class="social-icon">📧</span>
-                                <span>email</span>
-                            </a>
-                            <a href="https://www.linkedin.com/in/rafamends89/" target="_blank" class="social-link">
-                                <span class="social-icon">💼</span>
-                                <span>linkedin</span>
-                            </a>
-                            <a href="https://github.com/cristal089" target="_blank" class="social-link">
-                                <span class="social-icon">💻</span>
-                                <span>github</span>
-                            </a>
-                            <a href="https://cristal089.itch.io/" target="_blank" class="social-link">
-                                <span class="social-icon">🎮</span>
-                                <span>itch.io</span>
-                            </a>                            
-                            <a href="https://www.instagram.com/cristalquetal/" target="_blank" class="social-link">
-                                <span class="social-icon">🎨</span>
-                                <span>instagram</span>
-                            </a>
-                        </div>
-                    </div>
+                    </div>            
+                    <img src="../images/welcome-image.jpg" alt="">
+                </div>
+                <div class="portfolio-grid">
+                    <img src="../images/project-image.jpg" alt="">
+                    <img src="../images/project-image.jpg" alt="">
+                    <img src="../images/project-image.jpg" alt="">
+                    <img src="../images/project-image.jpg" alt="">
+                    <img src="../images/project-image.jpg" alt="">
+                    <img src="../images/project-image.jpg" alt="">
+                    <img src="../images/project-image.jpg" alt="">
+                    <img src="../images/project-image.jpg" alt="">
                 </div>
             </div>
         </section>
+    </div> 
 
-    <!-- Modal para zoom das imagens -->
-    <div id="imageModal" class="image-modal">
-        <span class="modal-close">&times;</span>
-        <img class="modal-content" id="modalImage" src="" alt="">
-    </div>
-
-    <script src="script.js"></script>
+    <script src="../script.js"></script>
 </body>
 </html>
-

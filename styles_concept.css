@@ -1,0 +1,38 @@
+:root {
+    --green-lemon: #ccf81d;
+    --green-neon: #9cf189;
+    --green-lucio: #2fe41b;
+    --green-leaf: #a6c18c;
+    
+    --bg-white: #FEFEFE;
+    
+    --text-dark: #5a4d20;
+    --text-medium: #9a989d;
+    --text-light: #e2e0ed;
+    
+    --border-color: #596c2c;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    --shadow-strong: rgba(0, 0, 0, 0.2);
+    
+    --font-pixel: 'VT323', monospace;
+    --font-body: 'VT323', monospace;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--text-dark);
+    line-height: 1.8;
+    overflow-x: hidden;
+    font-size: 1.25rem;
+    letter-spacing: 0.5px;
+}
